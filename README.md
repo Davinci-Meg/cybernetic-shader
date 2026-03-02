@@ -1,5 +1,7 @@
 # Cybernetic Shader
 
+**[English](README.en.md)**
+
 GLSLフラグメントシェーダーによるリアルタイム サイバネティクス ビジュアライザー。
 
 WebGL 2.0 版（ブラウザ）と TouchDesigner GLSL TOP 版の両方を収録。
